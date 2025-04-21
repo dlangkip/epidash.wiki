@@ -120,4 +120,4 @@ For questions, suggestions, or contributions to EpiDash, please contact:
 
 **Amos Kiprotich Langat**  
 📧 dlang@benfex.net  
-🔗 [[Portfolio](https://dlang.benfex.net/)](https://dlang.benfex.net) | [[GitHub](https://github.com/dlangkip)](https://github.com/dlangkip)
+🔗 [Portfolio](https://dlang.benfex.net) · [GitHub](https://github.com/dlangkip)
